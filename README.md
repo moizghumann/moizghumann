@@ -1,16 +1,15 @@
-## Hi there 👋
+# I design and build B2B software
 
-<!--
-**moizghumann/moizghumann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work with early-stage founders on what to build, how it should work, and how to ship it. I’m drawn to workflows where the interface has to make a messy system understandable.
 
-Here are some ideas to get you started:
+**[InvoBill](https://moiz.fyi/work/invobill)** · Previously founding product engineer. I shaped customer-level collections, tied actions and conversations to the right invoices, and worked on QuickBooks Online sync and recovery. One decision shaped the workflow: a customer saying they paid and an accounting-confirmed settlement need different states.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Public code
+
+**[Personal Assistant](https://github.com/moizghumann/personal-assistant)** · A Telegram assistant with a Cloudflare workflow for ordering replies within each conversation and handling rate limits.
+
+**[Agent Card](https://github.com/moizghumann/agent-card)** · Turns a public business website into structured JSON. A deterministic scan records the evidence first, so the output can keep unknowns explicit.
+
+**[Earthquake Explorer](https://github.com/moizghumann/mapbox-world)** · A Mapbox globe for moving from regional earthquake clusters to individual events.
+
+[Portfolio](https://moiz.fyi) · [X](https://x.com/ghumanmoiz) · [Email](mailto:contact@moiz.fyi)
