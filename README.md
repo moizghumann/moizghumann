@@ -1,15 +1,17 @@
-# I design and build B2B software
+# Product engineer & designer
 
-I work with early-stage founders on what to build, how it should work, and how to ship it. I’m drawn to workflows where the interface has to make a messy system understandable.
+I work with early-stage founders on B2B products, shaping the workflow and building the systems behind it.
 
-**[InvoBill](https://moiz.fyi/work/invobill)** · Previously founding product engineer. I shaped customer-level collections, tied actions and conversations to the right invoices, and worked on QuickBooks Online sync and recovery. One decision shaped the workflow: a customer saying they paid and an accounting-confirmed settlement need different states.
+Previously founding product engineer at [InvoBill](https://moiz.fyi/work/invobill). I organized collections around the customer and kept each follow-up tied to the invoices it affected. I built across conversations, tasks, and QuickBooks Online sync and recovery. A promise to pay stayed in the collection workflow. Settlement had to come from accounting data.
 
-## Public code
+## Selected work
 
-**[Personal Assistant](https://github.com/moizghumann/personal-assistant)** · A Telegram assistant with a Cloudflare workflow for ordering replies within each conversation and handling rate limits.
+**[Personal Assistant](https://github.com/moizghumann/personal-assistant)** · A Telegram assistant that orders replies per conversation and tracks delivery acknowledgements across workflow retries.
 
-**[Agent Card](https://github.com/moizghumann/agent-card)** · Turns a public business website into structured JSON. A deterministic scan records the evidence first, so the output can keep unknowns explicit.
+**[Agent Card](https://github.com/moizghumann/agent-card)** · Extracts what customers can do on a business website into structured JSON, with source URLs and excerpts for its findings.
 
-**[Earthquake Explorer](https://github.com/moizghumann/mapbox-world)** · A Mapbox globe for moving from regional earthquake clusters to individual events.
+**[Locus](https://moiz.fyi/work/locus)** · An independent dashboard concept for reviewing agent allowances, spending limits, and blocked payments.
+
+**[Earthquake Explorer](https://github.com/moizghumann/mapbox-world)** · An interactive Mapbox globe that moves from regional clusters to individual events.
 
 [Portfolio](https://moiz.fyi) · [X](https://x.com/ghumanmoiz) · [Email](mailto:contact@moiz.fyi)
